@@ -1,13 +1,17 @@
 :root {
     /* base colors */
     --text-color: #ffffff;
-    --gradient-top: #0c2c688a;
-    --gradient-bottom: #0843b38a;
-    --border-radius-color: #2767df;
+    --gradient-top: #56bbff;
+    --gradient-upper-middle: #2696e0;
+    --gradient-lower-middle: #0d72b6;
+    --gradient-bottom: #00559b;
+    --border-radius-color: #00000000;
 
     /* buttons */
-    --button-color-text: #27ec42;
-    --button-color: #098119;
+    --button-gradient-top: #ff5656;
+    --button-gradient-upper-middle: #e02626;
+    --button-gradient-lower-middle: #af1010;
+    --button-gradient-bottom: #cc1717;
     --button-color-hover: #1c9e2d;
 
 }
@@ -31,28 +35,27 @@ body {
 }
 
 .mainBody {
-    background: linear-gradient(var(--gradient-top), var(--gradient-bottom));
-    border: 2px solid var(--border-radius-color);
-    border-radius: 30px;
+    background: linear-gradient(var(--gradient-top) 0%,
+            var(--gradient-upper-middle) 55%,
+            var(--gradient-lower-middle) 55%,
+            var(--gradient-bottom) 100%);
+    box-shadow: #00000075 0px 0px 10px;
+    border-radius: 15px;
+    padding: 15px;
     margin-top: 100px;
     margin-left: 200px;
     margin-right: 200px;
+    backdrop-filter: blur(5px);
 }
 
 button {
     color: var(--button-color-text);
-    background-color: var(--button-color);
-    border-radius: 50%;
+    background: linear-gradient(var(--button-gradient-top) 0%,
+            var(--button-gradient-upper-middle) 55%,
+            var(--button-gradient-lower-middle) 55%,
+            var(--button-gradient-bottom) 100%);
     border: none;
     box-sizing: unset;
-    font-size: 32px;
-}
-
-button:hover {
-    color: var(--button-color-text);
-    background-color: var(--button-color-hover);
-    border-radius: 50%;
-    border: none;
-    box-sizing: unset;
-    font-size: 32px;
+    font-size: 20px;
+    padding: 16px;
 }
