@@ -1,10 +1,12 @@
 :root {
+    --background-image: url("../media/background-default.jpg");
+
     /* base colors */
     --text-color: #ffffff;
-    --gradient-top: #56bbff;
-    --gradient-upper-middle: #2696e0;
-    --gradient-lower-middle: #0d72b6;
-    --gradient-bottom: #00559b;
+    --gradient-top: #56bbffbd;
+    --gradient-upper-middle: #2696e0bd;
+    --gradient-lower-middle: #0d72b6bd;
+    --gradient-bottom: #00559bbd;
     --border-radius-color: #00000000;
 
     /* buttons */
@@ -12,19 +14,37 @@
     --button-gradient-upper-middle: #e02626;
     --button-gradient-lower-middle: #af1010;
     --button-gradient-bottom: #cc1717;
-    --button-color-hover: #1c9e2d;
 
+    --button-gradient-top-hover: #db3d3d;
+    --button-gradient-upper-middle-hover: #c51313;
+    --button-gradient-lower-middle-hover: #970101;
+    --button-gradient-bottom-hover: #a70000;
 }
 
-.lightMode {
-    --text-color: #000000;
-    --gradient-top: #b9b9b98a;
-    --gradient-bottom: #ffffff8a;
-    --border-radius-color: #000000;
+.trueAero {
+    --background-image: url("../media/background-trueAero.jpg");
+
+    --text-color: #ffffff;
+    --gradient-top: #56bbffbd;
+    --gradient-upper-middle: #2696e0bd;
+    --gradient-lower-middle: #0d72b6bd;
+    --gradient-bottom: #00559bbd;
+    --border-radius-color: #00000000;
+
+    /* buttons */
+    --button-gradient-top: #56ff7b;
+    --button-gradient-upper-middle: #26e036;
+    --button-gradient-lower-middle: #10af25;
+    --button-gradient-bottom: #17cc4d;
+
+    --button-gradient-top-hover: #42db3d;
+    --button-gradient-upper-middle-hover: #13c522;
+    --button-gradient-lower-middle-hover: #019709;
+    --button-gradient-bottom-hover: #00a71c;
 }
 
 body {
-    background-image: url("../media/background.jpg");
+    background-image: var(--background-image);
     background-attachment: fixed;
     background-repeat: no-repeat;
     background-size: cover;
@@ -58,4 +78,13 @@ button {
     box-sizing: unset;
     font-size: 20px;
     padding: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transition: 0.3s;
+    background: linear-gradient(var(--button-gradient-top-hover) 0%,
+            var(--button-gradient-upper-middle-hover) 55%,
+            var(--button-gradient-lower-middle-hover) 55%,
+            var(--button-gradient-bottom-hover) 100%);
 }
