@@ -3,11 +3,9 @@
 
     /* base colors */
     --text-color: #ffffff;
-    --gradient-top: #56bbffbd;
-    --gradient-upper-middle: #2696e0bd;
-    --gradient-lower-middle: #0d72b6bd;
-    --gradient-bottom: #00559bbd;
-    --border-radius-color: #00000000;
+    --gradient-top: #56bbff;
+    --gradient-bottom: #00559b;
+    --border-radius-color: #0f077e;
 
     /* buttons */
     --button-gradient-top: #ff5656;
@@ -26,8 +24,6 @@
 
     --text-color: #ffffff;
     --gradient-top: #56bbffbd;
-    --gradient-upper-middle: #2696e0bd;
-    --gradient-lower-middle: #0d72b6bd;
     --gradient-bottom: #00559bbd;
     --border-radius-color: #00000000;
 
@@ -54,19 +50,7 @@ body {
     font-size: 32px;
 }
 
-.mainBody {
-    background: linear-gradient(var(--gradient-top) 0%,
-            var(--gradient-upper-middle) 55%,
-            var(--gradient-lower-middle) 55%,
-            var(--gradient-bottom) 100%);
-    box-shadow: #00000075 0px 0px 10px;
-    border-radius: 15px;
-    padding: 15px;
-    margin-top: 100px;
-    margin-left: 200px;
-    margin-right: 200px;
-    backdrop-filter: blur(5px);
-}
+
 
 button {
     color: var(--button-color-text);
@@ -87,4 +71,38 @@ button:hover {
             var(--button-gradient-upper-middle-hover) 55%,
             var(--button-gradient-lower-middle-hover) 55%,
             var(--button-gradient-bottom-hover) 100%);
+}
+
+.mainBody {
+    background: linear-gradient(var(--gradient-bottom) 0%,
+            var(--gradient-top) 100%);
+    box-shadow: #00000075 0px 0px 10px;
+    border-radius: 0px;
+    padding: 5vh;
+    margin-left: 17vw;
+    margin-right: 27vw;
+    backdrop-filter: blur(5px);
+}
+
+.header {
+    background: linear-gradient(var(--gradient-top) 0%,
+            var(--gradient-bottom) 100%);
+    box-shadow: #00000075 0px 0px 10px;
+    border-radius: 30px 30px 0px 0px;
+    padding: 15px;
+    margin-top: 20px;
+    margin-left: 15vw;
+    margin-right: 15vw;
+    backdrop-filter: blur(5px);
+}
+
+.bottomFooter {
+    background: linear-gradient(var(--gradient-top) 0%,
+            var(--gradient-bottom) 100%);
+    box-shadow: #00000075 0px 0px 10px;
+    border-radius: 0px 0px 30px 30px;
+    padding: 15px;
+    margin-left: 15vw;
+    margin-right: 15vw;
+    backdrop-filter: blur(5px);
 }
